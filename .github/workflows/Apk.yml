@@ -20,26 +20,26 @@ steps:
 ​- name: Criar projeto Android e arquivos Gradle
 run: |
   mkdir -p app/src/main/assets
-cat << 'EOF' > app/src/main/assets/index.html
-<!DOCTYPE html>
-<html><head><meta charset="utf-8"><title>JARVIS</title></head>
-<body><h1>JARVIS ZERO</h1></body></html>
-EOF
-​cat << 'EOF' > settings.gradle
-​pluginManagement {
-repositories {
-google()
-mavenCentral()
-gradlePluginPortal()
-}
-}
+  cat << 'EOF' > app/src/main/assets/index.html
+  <!DOCTYPE html>
+  <html><head><meta charset="utf-8"><title>JARVIS</title></head>
+  <body><h1>JARVIS ZERO</h1></body></html>
+  EOF
+  ​cat << 'EOF' > settings.gradle
+  ​pluginManagement {
+  repositories {
+  google()
+  mavenCentral()
+  gradlePluginPortal()
+  }
+  }
 rootProject.name = 'JARVIS-ZERO'
 include ':app'
 EOF
-​cat << 'EOF' > build.gradle
-plugins {
-id 'com.android.application' version '8.2.0' apply false
-}
+  ​cat << 'EOF' > build.gradle
+  plugins {
+  id 'com.android.application' version '8.2.0' apply false
+  }
 EOF
 ​- name: Compilar APK
 run: gradle assembleDebug --no-daemon
