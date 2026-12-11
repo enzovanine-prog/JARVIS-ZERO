@@ -32,14 +32,7 @@ run: |
   mavenCentral()
   gradlePluginPortal()
   }
-  rootProject.name = 'JARVIS-ZERO'
-include ':app'
-EOF
-  ​cat << 'EOF' > build.gradle
-  plugins {
-  id 'com.android.application' version '8.2.0' apply false
-  }
-EOF
+
 ​- name: Compilar APK
 run: gradle assembleDebug --no-daemon
 ​- name: Enviar APK como artefato
