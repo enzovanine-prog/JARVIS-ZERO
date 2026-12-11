@@ -32,7 +32,7 @@ run: |
   mavenCentral()
   gradlePluginPortal()
   }
-  }rootProject.name = 'JARVIS-ZERO'
+  rootProject.name = 'JARVIS-ZERO'
 include ':app'
 EOF
   ​cat << 'EOF' > build.gradle
