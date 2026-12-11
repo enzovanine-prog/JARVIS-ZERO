@@ -30,9 +30,8 @@ run: |
   repositories {
   google()
   mavenCentral()
-  gradlePluginPortal()
-  }
-  rootProject.name = 'JARVIS-ZERO'
+  gradlePluginPortal()}
+}  rootProject.name = 'JARVIS-ZERO'
 include ':app'
 EOF
   ​cat << 'EOF' > build.gradle
