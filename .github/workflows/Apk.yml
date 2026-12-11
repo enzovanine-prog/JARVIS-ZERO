@@ -19,7 +19,7 @@ steps:
     gradle-version: '8.9'
 ​- name: Criar projeto Android e arquivos Gradle
 run: |
-mkdir -p app/src/main/assets
+  mkdir -p app/src/main/assets
 cat << 'EOF' > app/src/main/assets/index.html
 <!DOCTYPE html>
 <html><head><meta charset="utf-8"><title>JARVIS</title></head>
