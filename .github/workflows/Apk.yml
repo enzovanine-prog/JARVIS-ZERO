@@ -15,8 +15,8 @@ steps:
     distribution: 'temurin'
     java-version: '17'
 - uses: gradle/actions/setup-gradle@v4
-with:
-gradle-version: '8.9'
+   with:
+    gradle-version: '8.9'
 - name: Criar projeto Android e arquivos Gradle
 run: |
 mkdir -p app/src/main/assets
